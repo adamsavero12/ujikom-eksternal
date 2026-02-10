@@ -73,6 +73,16 @@ export default function Navbar() {
               About
             </Link>
 
+            <Link
+              to="/list"
+              className={`font-medium transition-all hover:scale-105 ${isActive('/list')
+                ? 'text-indigo-600 font-bold'
+                : 'text-slate-600 hover:text-indigo-600'
+                }`}
+            >
+              List
+            </Link>
+
             {!user ? (
               <div className="flex items-center space-x-4">
                 <Link

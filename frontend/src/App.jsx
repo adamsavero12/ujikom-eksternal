@@ -8,6 +8,7 @@ import MyMessages from './pages/MyMessages';
 import Profile from './pages/Profile';
 import ApprovalPage from './pages/ApprovalPage';
 import About from './pages/About';
+import List from './pages/List';
 
 import AdminLayout from './components/AdminLayout';
 import AdminRoute from './routes/AdminRoute';
@@ -27,6 +28,7 @@ export default function App() {
           {/* PUBLIC */}
           <Route path="/" element={<Guestbook />} />
           <Route path="/about" element={<About />} />
+          <Route path="/list" element={<List />} />
 
           {/* GUEST ONLY (Redirect if logged in) */}
           <Route element={<GuestRoute />}>

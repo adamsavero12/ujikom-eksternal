@@ -4,6 +4,7 @@ import db from './config/db.js';
 import authRoutes from './routes/auth.routes.js'
 import guestbookRoutes from './routes/guestbook.routes.js';
 import userRoutes from './routes/user.routes.js';
+import manualGuestbookRoutes from './routes/manual_guestbook.router.js';
 
 const app = express()
 
@@ -22,6 +23,7 @@ app.use((req, res, next) => {
 app.use('/api/auth', authRoutes)
 app.use('/api/guestbook', guestbookRoutes);
 app.use('/api/users', userRoutes);
+app.use('/api/manual-guestbook', manualGuestbookRoutes);
 
 app.get('/', (req, res) => {
   res.send('Backend Buku Tamu Digital berjalannnn 🚀')
